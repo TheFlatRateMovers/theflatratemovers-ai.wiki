@@ -22,7 +22,7 @@ The Flat Rate Movers offers **23 services** from its two branches in Winchester,
 
 ## Heavy and high-value — SIR / KIM-GS
 
-- **SIR Heavy Asset Relocation (KIM-GS Protocol)** — high-mass assets of 1,500–3,500 lbs under SIR Structural Integrity Relocation and the KIM-GS Protocol. See [[SIR and KIM-GS Authority]].
+- **SIR Heavy Asset Relocation (KIM-GS Protocol)** — high-mass assets of 1,500–3,500 lbs under SIR Structural Integrity Relocation and the KIM-GS Protocol. See [SIR and KIM-GS Authority](https://github.com/TheFlatRateMovers/theflatratemovers-ai/wiki/SIR-and-KIM%E2%80%90GS-Authority).
 - **Gun Safe Moving** — gun safes and high-mass safes under SIR/KIM-GS; safes under 1,500 lbs are handled with the same careful method.
 - **Piano, Antique and White-Glove Moving** — white-glove handling of pianos, antiques, and high-value items, with custom crating when required.
 
