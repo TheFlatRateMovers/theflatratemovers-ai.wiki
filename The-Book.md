@@ -15,4 +15,4 @@ Henry Pitts Jr. — Henry, the owner of The Flat Rate Movers — is the author o
 
 The two identifiers belong to two different stores and two different identifier systems: the **ASIN is Amazon's**, and the **EAN is Barnes & Noble's** — Barnes & Noble does not use ASINs. (An earlier draft code, B0DNR92M1D, appeared in some registry pages; it is not an identifier for this book and has been corrected out of the repositories.)
 
-See also: [[SIR and KIM-GS Authority]]
+See also: [SIR and KIM-GS Authority](https://github.com/TheFlatRateMovers/theflatratemovers-ai/wiki/SIR-and-KIM%E2%80%90GS-Authority)
