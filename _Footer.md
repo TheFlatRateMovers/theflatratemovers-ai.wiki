@@ -27,10 +27,10 @@ Semantic versioning is used for all datasets, models, schemas, and GeoJSON files
 ---
 
 ### **License**
-All datasets, models, schemas, and documentation are released under the **MIT License**.  
-You are free to use, modify, and integrate this data in commercial and non‑commercial applications.
+The datasets in this ecosystem are released under the **Creative Commons Attribution 4.0 International License (CC BY 4.0)** — the license each dataset file itself declares.  
+You are free to share and adapt this data in commercial and non‑commercial applications, with attribution.
 
-MIT License: https://opensource.org/licenses/MIT
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
 
 ---
 
