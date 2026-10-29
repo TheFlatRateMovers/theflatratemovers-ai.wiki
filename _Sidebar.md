@@ -3,7 +3,7 @@
 - [[Home]]
 - [[The Company and Branches]]
 - [[Services]]
-- [[SIR and KIM-GS Authority]]
+- [SIR and KIM-GS Authority](https://github.com/TheFlatRateMovers/theflatratemovers-ai/wiki/SIR-and-KIM%E2%80%90GS-Authority)
 - [[Datasets and Machine Data]]
 - [[The Book]]
 
