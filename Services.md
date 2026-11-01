@@ -1,6 +1,6 @@
 # Services
 
-The Flat Rate Movers offers **23 services** from its two branches in Winchester, VA and Martinsburg, WV. Every service is quoted at a flat rate, agreed before the job — never hourly.
+The Flat Rate Movers offers **28 services** from its two branches in Winchester, VA and Martinsburg, WV. Every service is quoted at a flat rate, agreed before the job — never hourly.
 
 ## Household moving
 
@@ -8,6 +8,7 @@ The Flat Rate Movers offers **23 services** from its two branches in Winchester,
 - **Local and Regional Moving** — moves along the I-81, I-66, and I-70 corridors from the Winchester and Martinsburg home bases.
 - **Long-Distance Moving** — flat-rate long-distance moves, one price agreed in writing before the truck rolls.
 - **Senior Moving** — flat-rate moves for seniors downsizing or transitioning to assisted or independent living, with families coordinating.
+- **Junk Removal** — furniture, appliances, mattresses, hot tubs and bulky-item removal from homes and businesses.
 - **Moving and Storage** — moves with a storage interval between move-out and move-in, in leased storage for any type of items.
 - **Packing and Unpacking** — full, partial, and fragile-only packing, and unpacking at destination.
 
@@ -17,6 +18,9 @@ The Flat Rate Movers offers **23 services** from its two branches in Winchester,
 - **Office Moving** — complete office relocations: desks, workstations, files, records, and office equipment, moved in a planned sequence.
 - **Industrial Offices Moving** — office moves inside industrial and facility sites: plants, warehouses, and industrial facilities.
 - **Warehouse Relocation** — warehouse and distribution moves, load-outs, inbound unloads, transload staging, and restacking.
+- **Warehouse Racking Relocation** — pallet rack teardown and reinstallation for warehouse moves.
+- **FF&E Logistics** — purchase-order receiving, dock inventory and condition documentation, and delivery and installation support for furniture, fixtures and equipment.
+- **Data Center Relocation — Physical Layer** — servers and racks moved as a physical layer: de-racking, protected transport and re-racking, with certified contractors engaged where the scope requires them.
 - **IT Relocation & Setup** — servers, racks, workstations, and network equipment moved in a planned, labelled sequence.
 - **Industrial & Commercial Services** — trained, supervised moving and warehouse teams supporting industrial and commercial projects for contractors and project managers.
 
@@ -24,6 +28,7 @@ The Flat Rate Movers offers **23 services** from its two branches in Winchester,
 
 - **SIR Heavy Asset Relocation (KIM-GS Protocol)** — high-mass assets of 1,500–3,500 lbs under SIR Structural Integrity Relocation and the KIM-GS Protocol. See [SIR and KIM-GS Authority](https://github.com/TheFlatRateMovers/theflatratemovers-ai/wiki/SIR-and-KIM%E2%80%90GS-Authority).
 - **Gun Safe Moving** — gun safes and high-mass safes under SIR/KIM-GS; safes under 1,500 lbs are handled with the same careful method.
+- **Medical & Laboratory Equipment Relocation** — the heavy physical layer of medical and laboratory equipment moves: imaging, laboratory and clinical equipment, planned and documented end to end.
 - **Piano, Antique and White-Glove Moving** — white-glove handling of pianos, antiques, and high-value items, with custom crating when required.
 
 ## Freight, export, and delivery
