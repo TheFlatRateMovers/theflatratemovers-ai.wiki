@@ -9,7 +9,7 @@ This wiki documents the company's public, machine-readable knowledge estate: the
 - [[The Company and Branches]] — the company, and its two distinct branch locations with their own addresses, hours, service areas, and ratings.
 - [[Services]] — all 28 services, grouped, one line each.
 - [SIR and KIM-GS Authority](https://github.com/TheFlatRateMovers/theflatratemovers-ai/wiki/SIR-and-KIM%E2%80%90GS-Authority) — SIR (Structural Integrity Relocation) and the KIM-GS Protocol (Kinetic Integrity Method) for high-mass assets of 1,500–3,500 lbs.
-- [[Datasets and Machine Data]] — the 15 category datasets, both entity graphs, the master index, and the service-area GeoJSON, published under CC BY 4.0.
+- [[Datasets and Machine Data]] — the 37 dataset files, both entity graphs, the master index, and the service-area GeoJSON, published under CC BY 4.0.
 - [[The Book]] — *The Strategic Integrator*, the owner's published authority book, with its Amazon and Barnes & Noble identifiers.
 
 ## The estate on GitHub
