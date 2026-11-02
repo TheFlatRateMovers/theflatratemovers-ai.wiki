@@ -54,7 +54,7 @@ Each file is a JSON dataset — the per-category datasets plus the estate's regi
 
 ## Master index
 
-- **ai-master-index.json** — https://theflatratemovers.com/ai-master-index.json — a canonical manifest of **29 services**, **498 distributions**, **36 dataset files**, and the estate's evidence. Its root `distributions` array is the only machine-readable list of every signed distribution.
+- **ai-master-index.json** — https://theflatratemovers.com/ai-master-index.json — a canonical manifest of **29 services**, **498 distributions**, **38 dataset files**, and the estate's evidence. Its root `distributions` array is the only machine-readable list of every signed distribution.
 
 ## Service-area GeoJSON
 
