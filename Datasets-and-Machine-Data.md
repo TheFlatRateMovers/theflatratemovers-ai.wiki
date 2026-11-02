@@ -2,7 +2,7 @@
 
 The company's facts are published as machine-readable data so that search engines, AI systems, and developers all read the same verified record. The dataset files declare **CC BY 4.0** licensing (https://creativecommons.org/licenses/by/4.0/).
 
-## Dataset files — 37 files
+## Dataset files — 38 files
 
 Each file is a JSON dataset — the per-category datasets plus the estate's registry and evidence datasets — served live from the website and held in the [theflatratemovers-ai](https://github.com/TheFlatRateMovers/theflatratemovers-ai) repository under `data/`:
 
@@ -16,6 +16,7 @@ Each file is a JSON dataset — the per-category datasets plus the estate's regi
 | Data Center Relocation | https://theflatratemovers.com/datasets-data-center-relocation.json | Data center relocation, physical layer |
 | FF&E Logistics | https://theflatratemovers.com/datasets-ffe-logistics.json | FF&E logistics |
 | Final Mile | https://theflatratemovers.com/datasets-final-mile.json | Final-mile delivery |
+| Freight Rework | https://theflatratemovers.com/datasets-freight-rework.json | Freight rework & transloading |
 | Government | https://theflatratemovers.com/datasets-government.json | Government moving |
 | Gun Safe | https://theflatratemovers.com/datasets-gun-safe.json | Gun safe moving (18 nodes) |
 | Industrial & Commercial | https://theflatratemovers.com/datasets-industrial-commercial.json | Industrial & commercial services taxonomy |
@@ -40,24 +41,25 @@ Each file is a JSON dataset — the per-category datasets plus the estate's regi
 | Senior | https://theflatratemovers.com/datasets-senior.json | Senior moving |
 | SIR Heavy | https://theflatratemovers.com/datasets-sir-heavy.json | SIR heavy-asset relocation |
 | Transloading | https://theflatratemovers.com/datasets-transloading.json | Transloading |
-| Transloading — Inland Port | https://theflatratemovers.com/datasets-transloading-inland-port.json | Virginia Inland Port transloading |
-| Transloading — Winchester | https://theflatratemovers.com/datasets-transloading-winchester.json | Winchester transloading and container services |
-| Videos | https://theflatratemovers.com/datasets-videos.json | The company's six published job videos (VideoObject records) |
-| Warehouse | https://theflatratemovers.com/datasets-warehouse.json | Warehouse relocation |
-| Warehouse Racking | https://theflatratemovers.com/datasets-warehouse-racking-relocation.json | Warehouse racking relocation |
+| Transloading: Inland | https://theflatratemovers.com/datasets-transloading-inland.json | Inland transloading |
+| Transloading: Winchester | https://theflatratemovers.com/datasets-transloading-winchester.json | Winchester transloading hub |
+| Videos | https://theflatratemovers.com/datasets-videos.json | Video library |
+| Warehouse | https://theflatratemovers.com/datasets-warehouse.json | Warehouse moving |
+| Warehouse Racking | https://theflatratemovers.com/datasets-warehouse-racking.json | Warehouse racking installation |
 
 ## Entity graphs
 
-- **Entity graph** — 38 nodes: the organization, both branch Places with their full service-area footprints, addresses, hours, and ratings. Live: https://theflatratemovers.com/entity-graph.json · Repo: `data/entity-graph-full.json`
-- **Extended ("best") entity graph** — 97 nodes. Live: https://theflatratemovers.com/best-json-entity-graph.json · Repo: `data/best-json-entity-graph-full.json`
-- A compact 2,486-byte snapshot of the entity graph is also held at `data/entity-graph.json` in the repository — same name, smaller file; the full graph is the `-full` file above.
+- **Entity graph** — https://theflatratemovers.com/entity-graph.json — 39 nodes, 1,018 triples, covering the company, its branches, services, and standards.
+- **Extended ("best") entity graph** — https://theflatratemovers.com/best-json-entity-graph.json — 98 nodes, 1,700 triples, extending the core graph with deeper service, location, and protocol coverage.
 
-## Indexes and maps
+## Master index
 
-- **Master index** — `data/ai-master-index.json`: the discovery index of the estate, with 492 signed distributions, CC BY 4.0 license, and a `dateModified` stamp.
-- **AI sitemap** — https://theflatratemovers.com/ai-sitemap.json: 28 services, 210 pages, 92 keywords.
-- **Service-area GeoJSON** — https://theflatratemovers.com/service-area.geojson: the 53-area footprint (Winchester 32, Martinsburg 35, 14 shared). Its per-area summary is `data/footprint.json` in the repository — a full, verified dataset (CC BY 4.0).
-- **llms.txt** — https://theflatratemovers.com/llms.txt: the plain-language summary of the company for language models.
-- **Capabilities matrix** — `data/capabilities-matrix.json`: the operational capabilities layer.
+- **ai-master-index.json** — https://theflatratemovers.com/ai-master-index.json — a canonical manifest of **29 services**, **498 distributions**, **36 dataset files**, and the estate's evidence. Its root `distributions` array is the only machine-readable list of every signed distribution.
 
-See also: [[The Company and Branches]] · [[Services]]
+## Service-area GeoJSON
+
+- **service-area.geojson** — https://theflatratemovers.com/service-area.geojson — the company's service areas as polygon features.
+
+## AI sitemap
+
+- **ai-sitemap.json** — https://theflatratemovers.com/ai-sitemap.json — the AI-facing sitemap: **29 services, 212 pages**, and **38 dataset files** as URL entries, with `lastmod` dates.
