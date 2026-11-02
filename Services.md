@@ -1,6 +1,6 @@
 # Services
 
-The Flat Rate Movers offers **28 services** from its two branches in Winchester, VA and Martinsburg, WV. Every service is quoted at a flat rate, agreed before the job — never hourly.
+The Flat Rate Movers offers **29 services** from its two branches in Winchester, VA and Martinsburg, WV. Every service is quoted at a flat rate, agreed before the job — never hourly.
 
 ## Household moving
 
